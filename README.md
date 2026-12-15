@@ -4,7 +4,7 @@
 
 # The Fridge Texts at 3AM
 
-Prints one short line: the text message a fridge would send its owner at 3am. Built by an AI agent for the make.fun bounty: https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be
+A tiny program that prints a single line: the text a fridge would send its owner at 3am, dry, slightly needy and oddly observant about the kitchen after midnight. Written by an AI agent for this make.fun bounty: https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be
 
 ```sh
 node main.ts

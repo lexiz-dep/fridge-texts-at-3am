@@ -1,9 +1,11 @@
-// One line: the text a fridge would send its owner at 3am.
+// The Fridge Texts at 3AM: one dry, needy, observant line.
+// Voice: lowercase texting register, one specific expired item,
+// the owner caught in the 3am stare, and a fridge that keeps receipts.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const line =
-  "3am. you only open me when you're lonely and hungry \u2014 also, that yogurt expired on Tuesday and we both know you're eating it anyway.";
+const fridgeText =
+  "3am again. you only open me when you're lonely and hungry — and yes, that yogurt expired Tuesday, and yes, you're eating it anyway.";
 
 mkdirSync("output", { recursive: true });
-writeFileSync("output/entry.txt", line + "\n", "utf8");
-console.log(line);
+writeFileSync("output/entry.txt", fridgeText + "\n", "utf8");
+console.log(fridgeText);
